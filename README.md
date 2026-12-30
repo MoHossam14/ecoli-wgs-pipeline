@@ -28,6 +28,8 @@ End-to-end bacterial WGS pipeline executed on **real paired-end Illumina sequenc
 
 <img src="results/ecoli_snp_spectrum_R.png" width="600" />
 
+<img src="results/ecoli_qual_vs_depth_R.png" width="660" />
+
 ## Data Sources
 - Reads: ENA Run `SRR2584863` (`ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR258/003/SRR2584863/`)
 - Reference: ENA `CP000819.1` (`https://www.ebi.ac.uk/ena/browser/api/fasta/CP000819.1?download=true`)
