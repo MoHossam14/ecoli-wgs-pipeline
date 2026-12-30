@@ -1,0 +1,14 @@
+data/raw/*.fastq.gz
+data/raw/*.aria2
+data/clean/*.fastq.gz
+data/ref/*.fasta
+data/ref/*.amb
+data/ref/*.ann
+data/ref/*.bwt
+data/ref/*.fai
+data/ref/*.pac
+data/ref/*.sa
+results/bam/
+results/depth.tsv
+qc/before/*.zip
+qc/after/*.zip
