@@ -12,3 +12,8 @@ results/bam/
 results/depth.tsv
 qc/before/*.zip
 qc/after/*.zip
+
+# Nextflow runtime files
+work/
+.nextflow*
+results_nf/bam/
